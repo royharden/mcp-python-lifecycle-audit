@@ -8,7 +8,7 @@ an error outcome.
 
 ## Set up on Windows
 
-Use PowerShell, Git, Python 3.12 and uv. Obtain a checkout of the public
+Use PowerShell, Git, Python 3.11 or 3.12, and uv. Obtain a checkout of the public
 [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) at
 `d7845c073a2b9ba5ab2817ecf93d3e45ef24cd14`. Then run these commands from
 this study directory, substituting the checkout path you chose.
@@ -17,6 +17,7 @@ this study directory, substituting the checkout path you chose.
 .\setup.ps1 -SdkCheckout 'path\to\python-sdk'
 .\.venv\Scripts\python.exe -B audit.py --scenario success
 .\.venv\Scripts\python.exe -B audit.py --scenario slow --deadline 0.5
+New-Item -ItemType Directory -Force .test-tmp | Out-Null
 .\.venv\Scripts\python.exe -B -m pytest -q
 ```
 
