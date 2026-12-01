@@ -1,0 +1,13 @@
+[project]
+name = "mcp-python-lifecycle-audit"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["mcp", "mcp-types", "psutil>=7", "pytest>=8"]
+
+[tool.uv.sources]
+mcp = { path = ".sdk", editable = true }
+mcp-types = { path = ".sdk/src/mcp-types", editable = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider --basetemp=.test-tmp/pytest"

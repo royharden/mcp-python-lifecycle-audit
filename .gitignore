@@ -1,0 +1,6 @@
+.sdk/
+.uv-cache/
+.venv/
+.test-tmp/
+__pycache__/
+sdk-source.tar
